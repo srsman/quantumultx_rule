@@ -1,0 +1,26 @@
+# 红果短剧瘦身 · HongGuo Lite (Quantumult X 远程分流)
+# 拦截穿山甲广告 SDK、广告素材签名域与埋点上报，无需 MITM 与证书
+
+# ── 穿山甲 / Pangle 广告 SDK ──
+host-keyword, pangolin, reject
+host-suffix, pglstatp-toutiao.com, reject
+host-suffix, pglstatp-toutiao-b.com, reject
+
+# ── 广告素材签名域（p3/p6/p9-ad-sign.byteimg.com）──
+host-keyword, -ad-sign.byteimg.com, reject
+
+# ── 广告跳转 ──
+host, zlink.ugsdk.cn, reject
+
+# ── 字节广告 API 子域 ──
+host-wildcard, ads*-normal.zijieapi.com, reject
+
+# ── 埋点 / 上报（介意可注释掉）──
+host, mon.toutiaocloud.net, reject
+host, mon.toutiaocloud.com, reject
+host, i.snssdk.com, reject
+host, i-lq.snssdk.com, reject
+host, is.snssdk.com, reject
+host, is-lq.snssdk.com, reject
+host-keyword, applog.fqnovel.com, reject
+host-keyword, -misc.fqnovel.com, reject
